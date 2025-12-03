@@ -1,0 +1,9 @@
+{
+  "total_samples": 25,
+  "num_clusters": 50,
+  "avg_text_length": 11.07,
+  "dataset_name": "mteb/reddit-clustering",
+  "splits": [
+    "test"
+  ]
+}
